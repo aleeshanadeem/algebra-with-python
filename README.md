@@ -16,9 +16,6 @@ This project demonstrates how to solve algebraic and symbolic mathematics proble
 * Matplotlib
 * Google Colab
 
-## Goal
-
-The purpose of this notebook is to practice mathematical problem-solving using Python and symbolic computation.
 
 ## Author
 
