@@ -20,3 +20,5 @@ This project demonstrates how to solve algebraic and symbolic mathematics proble
 ## Author
 
 Aleesha Nadeem
+
+----
